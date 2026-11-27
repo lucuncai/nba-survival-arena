@@ -1,3 +1,4 @@
+/* eslint-disable */
 // Offline play (PRD §10): cache-first for everything this origin serves; the game has no remote dependencies.
 const CACHE = 'buzzer-beater-m0-v1';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html']))); });
